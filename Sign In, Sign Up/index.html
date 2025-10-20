@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <button class="button" id="button"><a href="/index.html" class="link">Back</a></button>
+    <div class="container" id="container">
+        <div class="form-container sign-up-container">
+            <form id="signUpForm">
+                <h1>Create Account</h1>
+                <input type="text" id="signupname" placeholder="Name">
+                <input type="email" id="signupemail" placeholder="Email">
+                <div class="password-field">
+                    <input type="password" id="signupPassword" placeholder="Password">
+                    <img src="./Assets/eye-solid-full.svg" class="toggle-password" data-target="signupPassword">
+                </div>
+                <div class="password-field">
+                    <input type="password" id="signupConfirm" placeholder="Confirm Password">
+                    <img src="./Assets/eye-solid-full.svg" class="toggle-password" data-target="signupConfirm">
+                </div>
+                <span id="signupMessage" class="message"></span>
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+
+        <div class="form-container sign-in-container">
+            <form id="signInForm">
+                <h1>Sign In</h1>
+                <input type="email" id="signinemail" placeholder="Email">
+                <div class="password-field">
+                    <input type="password" id="signinPassword" placeholder="Password">
+                    <img src="Assets/eye-solid-full.svg" class="toggle-password" data-target="signinPassword">
+                </div>
+                <span id="signInMessage"></span>
+                <button type="submit">Sign In</button>
+            </form>
+        </div>
+        <div class="overlay-container">
+            <div class="overlay">
+                <div class="overlay-panel overlay-left">
+                    <h1>Welcome Back!</h1>
+                    <p>To keep connected, please login!</p>
+                    <button class="ghost" id="signIn">Sign In</button>
+                </div>
+                <div class="overlay-panel overlay-right">
+                    <h1>Hello Friend!</h1>
+                    <p>Enter your details, and start your journey!</p>
+                    <button class="ghost" id="signUp">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
